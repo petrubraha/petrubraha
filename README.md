@@ -10,7 +10,7 @@ Simpler projects consist of only one repository and can be explored directly on 
 | 🛒  | [InAndOut](https://github.com/InAndOut-Stack)               | In Development                           |
 | 🛎️  | [Fluxo](https://github.com/fluxo-stack)                     | Abandoned                                |
 | 🎮  | [My Game Journal](https://github.com/my-game-journal-stack) | Completed                                |
-| 🎓  | [FII](https://github.com/FII-Stack)                         | In Development                           |
+| 🎓  | [FII](https://github.com/varful-stack)                      | In Development                           |
 | 📚  | [Classes](https://github.com/petrubraha-classes)            | University Assignments                   |
 | 🧪  | [Prototypes](https://github.com/petrubraha-prototypes)      | Failed Initiatives                       |
 
